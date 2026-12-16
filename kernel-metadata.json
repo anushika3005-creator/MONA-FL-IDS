@@ -1,0 +1,17 @@
+{
+  "id": "<your-kaggle-username>/mona-fl-ids",
+  "title": "MONA FL IDS",
+  "code_file": "MONA_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dhoogla/cicids2017",
+    "dhoogla/unswnb15",
+    "mohamedamineferrag/edgeiiotset-cyber-security-dataset-of-iot-iiot"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
